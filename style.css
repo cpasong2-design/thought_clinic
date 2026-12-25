@@ -157,6 +157,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   font-size: 10px;
   line-height: 1;
 }
+.resume-btn[hidden] { display: none; }
 .resume-btn {
   background: var(--play-bg);
   border-color: transparent;
@@ -337,6 +338,7 @@ select#sleepSel {
 .opt-row-auto { justify-content: space-between; }
 .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-soft); cursor: pointer; }
 .chk input { width: 16px; height: 16px; accent-color: var(--terra-ink); }
+.player-script-btn[hidden] { display: none; }
 .player-script-btn {
   padding: 5px 11px;
   border-radius: 999px;

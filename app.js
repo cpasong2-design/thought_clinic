@@ -274,7 +274,7 @@
     h2.textContent = p.no + '부 · ' + p.title;
     const meta = document.createElement('p');
     meta.className = 'part-meta';
-    meta.textContent = p.count + '편 · ' + fmtDurLong(p.dur) + (p.range ? ' · ' + p.range : '');
+    meta.textContent = p.count + '편 · ' + fmtDurLong(p.dur);
     info.appendChild(h2);
     info.appendChild(meta);
 
